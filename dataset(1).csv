@@ -1,0 +1,301 @@
+text,sentiment,clean_text,label
+I disliked this restaurant,Negative,disliked restaurant,0
+Poor story and terrible quality,Negative,poor story terrible quality,0
+I am very disappointed with this delivery,Negative,disappointed delivery,0
+I really enjoyed this performance,Positive,really enjoyed performance,1
+This was a very bad film,Negative,bad film,0
+I was very dissatisfied with this service,Negative,dissatisfied service,0
+This was a very bad service,Negative,bad service,0
+The purchase was excellent,Positive,purchase excellent,1
+I am very happy with this movie,Positive,happy movie,1
+Poor product and terrible quality,Negative,poor product terrible quality,0
+"Terrible performance, not recommended",Negative,terrible performance recommended,0
+I really enjoyed this film,Positive,really enjoyed film,1
+This experience was absolutely terrible,Negative,experience absolutely terrible,0
+The delivery was fantastic and wonderful,Positive,delivery fantastic wonderful,1
+I am very disappointed with this experience,Negative,disappointed experience,0
+This delivery was absolutely terrible,Negative,delivery absolutely terrible,0
+I am very disappointed with this restaurant,Negative,disappointed restaurant,0
+The movie was horrible and disappointing,Negative,movie horrible disappointing,0
+This delivery was absolutely amazing,Positive,delivery absolutely amazing,1
+I disliked this restaurant,Negative,disliked restaurant,0
+The movie was excellent,Positive,movie excellent,1
+I am very happy with this story,Positive,happy story,1
+Poor story and terrible quality,Negative,poor story terrible quality,0
+I disliked this film,Negative,disliked film,0
+The experience was fantastic and wonderful,Positive,experience fantastic wonderful,1
+The movie was fantastic and wonderful,Positive,movie fantastic wonderful,1
+This experience was absolutely terrible,Negative,experience absolutely terrible,0
+I am very disappointed with this story,Negative,disappointed story,0
+I am very disappointed with this product,Negative,disappointed product,0
+I disliked this service,Negative,disliked service,0
+This was a great film,Positive,great film,1
+Poor experience and terrible quality,Negative,poor experience terrible quality,0
+I loved this restaurant,Positive,loved restaurant,1
+This performance was absolutely amazing,Positive,performance absolutely amazing,1
+This was a very bad performance,Negative,bad performance,0
+The product was excellent,Positive,product excellent,1
+The service was fantastic and wonderful,Positive,service fantastic wonderful,1
+Amazing service and great quality,Positive,amazing service great quality,1
+This was a great service,Positive,great service,1
+I was very satisfied with this service,Positive,satisfied service,1
+Amazing story and great quality,Positive,amazing story great quality,1
+Amazing movie and great quality,Positive,amazing movie great quality,1
+The purchase was horrible and disappointing,Negative,purchase horrible disappointing,0
+This purchase was absolutely amazing,Positive,purchase absolutely amazing,1
+I was very satisfied with this restaurant,Positive,satisfied restaurant,1
+"Excellent performance, highly recommended",Positive,excellent performance highly recommended,1
+"Terrible performance, not recommended",Negative,terrible performance recommended,0
+Poor performance and terrible quality,Negative,poor performance terrible quality,0
+This purchase was absolutely amazing,Positive,purchase absolutely amazing,1
+I am very disappointed with this film,Negative,disappointed film,0
+The experience was awful,Negative,experience awful,0
+Amazing film and great quality,Positive,amazing film great quality,1
+I am very disappointed with this purchase,Negative,disappointed purchase,0
+I loved this performance,Positive,loved performance,1
+"Terrible purchase, not recommended",Negative,terrible purchase recommended,0
+"Terrible performance, not recommended",Negative,terrible performance recommended,0
+I was very satisfied with this performance,Positive,satisfied performance,1
+This was a great story,Positive,great story,1
+Poor product and terrible quality,Negative,poor product terrible quality,0
+"Excellent delivery, highly recommended",Positive,excellent delivery highly recommended,1
+This was a very bad delivery,Negative,bad delivery,0
+I am very happy with this delivery,Positive,happy delivery,1
+I really enjoyed this film,Positive,really enjoyed film,1
+"Terrible product, not recommended",Negative,terrible product recommended,0
+I disliked this experience,Negative,disliked experience,0
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+The performance was excellent,Positive,performance excellent,1
+I really hated this movie,Negative,really hated movie,0
+The film was excellent,Positive,film excellent,1
+The performance was awful,Negative,performance awful,0
+The service was excellent,Positive,service excellent,1
+This service was absolutely amazing,Positive,service absolutely amazing,1
+The restaurant was horrible and disappointing,Negative,restaurant horrible disappointing,0
+I am very disappointed with this product,Negative,disappointed product,0
+The purchase was fantastic and wonderful,Positive,purchase fantastic wonderful,1
+The experience was horrible and disappointing,Negative,experience horrible disappointing,0
+I was very satisfied with this film,Positive,satisfied film,1
+This performance was absolutely amazing,Positive,performance absolutely amazing,1
+This was a great film,Positive,great film,1
+This purchase was absolutely terrible,Negative,purchase absolutely terrible,0
+Poor service and terrible quality,Negative,poor service terrible quality,0
+This was a very bad experience,Negative,bad experience,0
+This restaurant was absolutely amazing,Positive,restaurant absolutely amazing,1
+This movie was absolutely amazing,Positive,movie absolutely amazing,1
+This restaurant was absolutely amazing,Positive,restaurant absolutely amazing,1
+I really enjoyed this film,Positive,really enjoyed film,1
+The performance was fantastic and wonderful,Positive,performance fantastic wonderful,1
+"Excellent performance, highly recommended",Positive,excellent performance highly recommended,1
+This was a great experience,Positive,great experience,1
+The performance was fantastic and wonderful,Positive,performance fantastic wonderful,1
+I really hated this experience,Negative,really hated experience,0
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+I loved this story,Positive,loved story,1
+I was very dissatisfied with this performance,Negative,dissatisfied performance,0
+Amazing service and great quality,Positive,amazing service great quality,1
+I loved this service,Positive,loved service,1
+"Terrible performance, not recommended",Negative,terrible performance recommended,0
+The purchase was fantastic and wonderful,Positive,purchase fantastic wonderful,1
+I am very disappointed with this performance,Negative,disappointed performance,0
+"Excellent purchase, highly recommended",Positive,excellent purchase highly recommended,1
+I am very disappointed with this movie,Negative,disappointed movie,0
+I really enjoyed this experience,Positive,really enjoyed experience,1
+I am very happy with this experience,Positive,happy experience,1
+I really hated this movie,Negative,really hated movie,0
+The product was horrible and disappointing,Negative,product horrible disappointing,0
+This purchase was absolutely terrible,Negative,purchase absolutely terrible,0
+I really enjoyed this movie,Positive,really enjoyed movie,1
+This purchase was absolutely amazing,Positive,purchase absolutely amazing,1
+I really hated this film,Negative,really hated film,0
+This was a great movie,Positive,great movie,1
+I am very happy with this experience,Positive,happy experience,1
+I am very disappointed with this service,Negative,disappointed service,0
+The performance was excellent,Positive,performance excellent,1
+The service was awful,Negative,service awful,0
+I am very disappointed with this delivery,Negative,disappointed delivery,0
+This was a great film,Positive,great film,1
+I was very satisfied with this film,Positive,satisfied film,1
+The purchase was horrible and disappointing,Negative,purchase horrible disappointing,0
+The film was horrible and disappointing,Negative,film horrible disappointing,0
+This purchase was absolutely terrible,Negative,purchase absolutely terrible,0
+I loved this performance,Positive,loved performance,1
+"Terrible film, not recommended",Negative,terrible film recommended,0
+This was a very bad product,Negative,bad product,0
+This was a very bad experience,Negative,bad experience,0
+I really enjoyed this restaurant,Positive,really enjoyed restaurant,1
+This service was absolutely terrible,Negative,service absolutely terrible,0
+I loved this story,Positive,loved story,1
+Amazing movie and great quality,Positive,amazing movie great quality,1
+This was a very bad movie,Negative,bad movie,0
+This was a very bad restaurant,Negative,bad restaurant,0
+The movie was fantastic and wonderful,Positive,movie fantastic wonderful,1
+This was a great purchase,Positive,great purchase,1
+I disliked this story,Negative,disliked story,0
+The service was fantastic and wonderful,Positive,service fantastic wonderful,1
+"Terrible service, not recommended",Negative,terrible service recommended,0
+Poor delivery and terrible quality,Negative,poor delivery terrible quality,0
+The restaurant was horrible and disappointing,Negative,restaurant horrible disappointing,0
+"Terrible experience, not recommended",Negative,terrible experience recommended,0
+This was a very bad service,Negative,bad service,0
+The product was fantastic and wonderful,Positive,product fantastic wonderful,1
+I really enjoyed this purchase,Positive,really enjoyed purchase,1
+I loved this movie,Positive,loved movie,1
+I was very dissatisfied with this service,Negative,dissatisfied service,0
+I am very happy with this product,Positive,happy product,1
+"Terrible service, not recommended",Negative,terrible service recommended,0
+I was very dissatisfied with this service,Negative,dissatisfied service,0
+I loved this purchase,Positive,loved purchase,1
+I loved this restaurant,Positive,loved restaurant,1
+"Excellent film, highly recommended",Positive,excellent film highly recommended,1
+This story was absolutely amazing,Positive,story absolutely amazing,1
+The product was awful,Negative,product awful,0
+I was very satisfied with this delivery,Positive,satisfied delivery,1
+This was a very bad purchase,Negative,bad purchase,0
+"Terrible story, not recommended",Negative,terrible story recommended,0
+"Terrible story, not recommended",Negative,terrible story recommended,0
+I was very dissatisfied with this restaurant,Negative,dissatisfied restaurant,0
+I am very disappointed with this restaurant,Negative,disappointed restaurant,0
+Amazing experience and great quality,Positive,amazing experience great quality,1
+This was a very bad performance,Negative,bad performance,0
+I loved this product,Positive,loved product,1
+This was a very bad experience,Negative,bad experience,0
+This was a very bad film,Negative,bad film,0
+The delivery was excellent,Positive,delivery excellent,1
+"Excellent film, highly recommended",Positive,excellent film highly recommended,1
+I really enjoyed this service,Positive,really enjoyed service,1
+Amazing performance and great quality,Positive,amazing performance great quality,1
+Poor film and terrible quality,Negative,poor film terrible quality,0
+"Terrible service, not recommended",Negative,terrible service recommended,0
+I was very dissatisfied with this performance,Negative,dissatisfied performance,0
+Amazing experience and great quality,Positive,amazing experience great quality,1
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+The service was horrible and disappointing,Negative,service horrible disappointing,0
+The story was awful,Negative,story awful,0
+This was a great movie,Positive,great movie,1
+I am very happy with this service,Positive,happy service,1
+"Terrible service, not recommended",Negative,terrible service recommended,0
+The experience was fantastic and wonderful,Positive,experience fantastic wonderful,1
+This was a great delivery,Positive,great delivery,1
+I am very disappointed with this delivery,Negative,disappointed delivery,0
+I was very satisfied with this story,Positive,satisfied story,1
+I disliked this service,Negative,disliked service,0
+This movie was absolutely amazing,Positive,movie absolutely amazing,1
+The film was horrible and disappointing,Negative,film horrible disappointing,0
+This was a very bad story,Negative,bad story,0
+This movie was absolutely amazing,Positive,movie absolutely amazing,1
+The purchase was awful,Negative,purchase awful,0
+The product was horrible and disappointing,Negative,product horrible disappointing,0
+I really hated this performance,Negative,really hated performance,0
+The delivery was fantastic and wonderful,Positive,delivery fantastic wonderful,1
+I was very satisfied with this product,Positive,satisfied product,1
+I am very happy with this delivery,Positive,happy delivery,1
+I was very dissatisfied with this movie,Negative,dissatisfied movie,0
+This was a very bad purchase,Negative,bad purchase,0
+I am very disappointed with this movie,Negative,disappointed movie,0
+I am very disappointed with this performance,Negative,disappointed performance,0
+I am very happy with this service,Positive,happy service,1
+I really hated this restaurant,Negative,really hated restaurant,0
+I really hated this performance,Negative,really hated performance,0
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+I disliked this delivery,Negative,disliked delivery,0
+This delivery was absolutely amazing,Positive,delivery absolutely amazing,1
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+The restaurant was excellent,Positive,restaurant excellent,1
+I am very disappointed with this service,Negative,disappointed service,0
+This film was absolutely terrible,Negative,film absolutely terrible,0
+The restaurant was awful,Negative,restaurant awful,0
+I disliked this product,Negative,disliked product,0
+I was very satisfied with this performance,Positive,satisfied performance,1
+The performance was excellent,Positive,performance excellent,1
+The product was excellent,Positive,product excellent,1
+The story was excellent,Positive,story excellent,1
+Poor story and terrible quality,Negative,poor story terrible quality,0
+Amazing delivery and great quality,Positive,amazing delivery great quality,1
+Amazing product and great quality,Positive,amazing product great quality,1
+This purchase was absolutely terrible,Negative,purchase absolutely terrible,0
+I really enjoyed this film,Positive,really enjoyed film,1
+"Excellent film, highly recommended",Positive,excellent film highly recommended,1
+The service was awful,Negative,service awful,0
+The experience was horrible and disappointing,Negative,experience horrible disappointing,0
+Amazing service and great quality,Positive,amazing service great quality,1
+The performance was excellent,Positive,performance excellent,1
+The product was awful,Negative,product awful,0
+I am very disappointed with this performance,Negative,disappointed performance,0
+I was very dissatisfied with this performance,Negative,dissatisfied performance,0
+This purchase was absolutely amazing,Positive,purchase absolutely amazing,1
+I am very disappointed with this story,Negative,disappointed story,0
+The film was fantastic and wonderful,Positive,film fantastic wonderful,1
+I really enjoyed this service,Positive,really enjoyed service,1
+I really hated this story,Negative,really hated story,0
+The purchase was horrible and disappointing,Negative,purchase horrible disappointing,0
+I am very happy with this experience,Positive,happy experience,1
+I disliked this delivery,Negative,disliked delivery,0
+I am very disappointed with this movie,Negative,disappointed movie,0
+I was very dissatisfied with this film,Negative,dissatisfied film,0
+I am very disappointed with this delivery,Negative,disappointed delivery,0
+I loved this purchase,Positive,loved purchase,1
+The purchase was excellent,Positive,purchase excellent,1
+This service was absolutely amazing,Positive,service absolutely amazing,1
+I disliked this movie,Negative,disliked movie,0
+"Terrible movie, not recommended",Negative,terrible movie recommended,0
+I was very dissatisfied with this performance,Negative,dissatisfied performance,0
+I disliked this product,Negative,disliked product,0
+I was very dissatisfied with this delivery,Negative,dissatisfied delivery,0
+This was a great purchase,Positive,great purchase,1
+This was a very bad movie,Negative,bad movie,0
+I loved this film,Positive,loved film,1
+Poor movie and terrible quality,Negative,poor movie terrible quality,0
+"Terrible movie, not recommended",Negative,terrible movie recommended,0
+"Terrible performance, not recommended",Negative,terrible performance recommended,0
+This performance was absolutely amazing,Positive,performance absolutely amazing,1
+The service was excellent,Positive,service excellent,1
+I was very satisfied with this purchase,Positive,satisfied purchase,1
+The experience was excellent,Positive,experience excellent,1
+"Excellent service, highly recommended",Positive,excellent service highly recommended,1
+I am very happy with this movie,Positive,happy movie,1
+This performance was absolutely amazing,Positive,performance absolutely amazing,1
+"Excellent product, highly recommended",Positive,excellent product highly recommended,1
+"Excellent service, highly recommended",Positive,excellent service highly recommended,1
+"Terrible product, not recommended",Negative,terrible product recommended,0
+This was a great service,Positive,great service,1
+"Excellent purchase, highly recommended",Positive,excellent purchase highly recommended,1
+I was very satisfied with this purchase,Positive,satisfied purchase,1
+I was very dissatisfied with this experience,Negative,dissatisfied experience,0
+"Excellent movie, highly recommended",Positive,excellent movie highly recommended,1
+Amazing delivery and great quality,Positive,amazing delivery great quality,1
+This service was absolutely terrible,Negative,service absolutely terrible,0
+I really hated this delivery,Negative,really hated delivery,0
+I am very happy with this performance,Positive,happy performance,1
+I disliked this service,Negative,disliked service,0
+I really hated this experience,Negative,really hated experience,0
+This was a great service,Positive,great service,1
+The performance was fantastic and wonderful,Positive,performance fantastic wonderful,1
+This film was absolutely terrible,Negative,film absolutely terrible,0
+This product was absolutely terrible,Negative,product absolutely terrible,0
+I am very disappointed with this performance,Negative,disappointed performance,0
+I am very disappointed with this performance,Negative,disappointed performance,0
+Poor experience and terrible quality,Negative,poor experience terrible quality,0
+I loved this product,Positive,loved product,1
+The product was excellent,Positive,product excellent,1
+"Terrible purchase, not recommended",Negative,terrible purchase recommended,0
+I was very dissatisfied with this restaurant,Negative,dissatisfied restaurant,0
+"Excellent movie, highly recommended",Positive,excellent movie highly recommended,1
+I really hated this story,Negative,really hated story,0
+The story was awful,Negative,story awful,0
+This was a very bad delivery,Negative,bad delivery,0
+The story was horrible and disappointing,Negative,story horrible disappointing,0
+The delivery was fantastic and wonderful,Positive,delivery fantastic wonderful,1
+I really enjoyed this product,Positive,really enjoyed product,1
+I was very dissatisfied with this film,Negative,dissatisfied film,0
+The movie was fantastic and wonderful,Positive,movie fantastic wonderful,1
+I loved this experience,Positive,loved experience,1
+This experience was absolutely terrible,Negative,experience absolutely terrible,0
+"Excellent story, highly recommended",Positive,excellent story highly recommended,1
+Poor delivery and terrible quality,Negative,poor delivery terrible quality,0
+This was a great delivery,Positive,great delivery,1
+I really hated this film,Negative,really hated film,0
+Amazing film and great quality,Positive,amazing film great quality,1
+Amazing product and great quality,Positive,amazing product great quality,1
+The performance was awful,Negative,performance awful,0
+I really enjoyed this restaurant,Positive,really enjoyed restaurant,1
